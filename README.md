@@ -27,3 +27,17 @@ npm run dev
 ```
 
 The frontend runs at `http://localhost:5173` and talks to the backend at `http://localhost:8000`.
+
+## Run Everything Together
+
+After dependencies are installed, run this from the project root:
+
+```bash
+make dev
+```
+
+Or run the script directly:
+
+```bash
+./scripts/dev.sh
+```
